@@ -511,7 +511,7 @@
 				scope:carn_sex_target = { is_female = yes }
 				carnx_sex_scene_player_theme_2_trigger = { T1 = love T2 = respect }
 			}
-			save_scope_value_as = { name = sex_scene_quote value = flag:bdsm_quote_02 } # John Cleland, Memoirs of Fanny Hill
+			save_scope_value_as = { name = sex_scene_quote value = flag:bdsm_quote_10 } # John Cleland, Memoirs of Fanny Hill
 		}
 	}
 

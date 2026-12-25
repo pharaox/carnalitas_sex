@@ -27,6 +27,7 @@ scripted_trigger carnx_sex_debug_0001_valid_target_trigger = {
 
 carnx_sex_debug.0001 = {
 	type = character_event
+	orphan = yes
 	title = carnx_sex_debug.0001.t
 	desc = carnx_sex_debug.0001.desc
 	hidden = yes

@@ -7,6 +7,7 @@
 
 carnx_sex_scene.0001 = {
 	type = character_event
+	orphan = yes
 	title = carn_sex_scene.0001.t
 	desc = {
 		desc = carn_sex_scene.0001.desc_opening
