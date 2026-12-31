@@ -1,5 +1,12 @@
 # Changelog
 
+## Version 0.13.1
+
+### Bug Fixes
+
+* Fixed the sodomy, adultery, and incest warnings in sex interaction tooltips to show the name of the character's rite instead of their faith.
+* Fixed incest in sex interactions to be judged by the character's own rite instead of the main rite of their faith.
+
 ## Version 0.13.0
 
 ### Compatibility

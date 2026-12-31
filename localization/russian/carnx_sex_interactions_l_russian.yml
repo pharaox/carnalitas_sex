@@ -13,12 +13,12 @@
  carnx_sex_interaction_bdsm_warning_tt: "#X Удовлетворение темных страстей#!"
  carnx_rape_interaction_warning_tt: "#X Raping your prisoner#!"
 
- carnx_sex_interaction_sodomy_crime_warning_tt: "#X [character.GetFaith.GetName] запрещает содомию#!"
- carnx_sex_interaction_sodomy_shunned_warning_tt: "#X [character.GetFaith.GetName] порицает содомию#!"
- carnx_sex_interaction_adultery_crime_warning_tt: "#X [character.GetFaith.GetName] запрещает прелюбодеяние#!"
- carnx_sex_interaction_adultery_shunned_warning_tt: "#X [character.GetFaith.GetName] осуждает прелюбодеяние#!"
- carnx_sex_interaction_incest_crime_warning_tt: "#X [character.GetFaith.GetName] запрещает кровосмешение#!"
- carnx_sex_interaction_incest_shunned_warning_tt: "#X [character.GetFaith.GetName] порицает кровосмешение#!"
+ carnx_sex_interaction_sodomy_crime_warning_tt: "#X [character.GetRite.GetName] запрещает содомию#!"
+ carnx_sex_interaction_sodomy_shunned_warning_tt: "#X [character.GetRite.GetName] порицает содомию#!"
+ carnx_sex_interaction_adultery_crime_warning_tt: "#X [character.GetRite.GetName] запрещает прелюбодеяние#!"
+ carnx_sex_interaction_adultery_shunned_warning_tt: "#X [character.GetRite.GetName] осуждает прелюбодеяние#!"
+ carnx_sex_interaction_incest_crime_warning_tt: "#X [character.GetRite.GetName] запрещает кровосмешение#!"
+ carnx_sex_interaction_incest_shunned_warning_tt: "#X [character.GetRite.GetName] порицает кровосмешение#!"
 
  carnx_sex_orgy_option: "Включить второго партнера"
  carnx_sex_orgy_option_desc: "Включает второго партнера в любовную игру. Эта опция доступна, потому что персонаж обладает чертой $trait_lustful$ или $trait_rakish$ и имеются подходящие партнеры."

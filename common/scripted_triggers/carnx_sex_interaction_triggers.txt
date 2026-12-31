@@ -292,7 +292,7 @@ carnx_is_sex_with_character_sodomy_trigger = {
 }
 
 carnx_is_sex_with_character_incest_trigger = {
-	relation_with_character_is_incestuous_in_my_faith_trigger = { CHARACTER = $CHARACTER$ }
+	relation_with_character_is_incestuous_in_my_rite_trigger = { CHARACTER = $CHARACTER$ }
 }
 
 carnx_is_adultery_crime_trigger = {
