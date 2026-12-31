@@ -13,12 +13,12 @@
  carnx_sex_interaction_bdsm_warning_tt: "#X S’adonner à vos passions les plus sombres#!"
  carnx_rape_interaction_warning_tt: "#X Violer votre prisonnier#!"
 
- carnx_sex_interaction_sodomy_crime_warning_tt: "#X La sodomie est illégale en [character.GetFaith.GetName]#!"
- carnx_sex_interaction_sodomy_shunned_warning_tt: "#X La sodomie est mal vue en [character.GetFaith.GetName]#!"
- carnx_sex_interaction_adultery_crime_warning_tt: "#X L’adultère est illégal en [character.GetFaith.GetName]#!"
- carnx_sex_interaction_adultery_shunned_warning_tt: "#X L’adultère est mal vu en [character.GetFaith.GetName]#!"
- carnx_sex_interaction_incest_crime_warning_tt: "#X L’inceste est illégal en [character.GetFaith.GetName]#!"
- carnx_sex_interaction_incest_shunned_warning_tt: "#X L’inceste est mal vu en [character.GetFaith.GetName]#!"
+ carnx_sex_interaction_sodomy_crime_warning_tt: "#X La sodomie est illégale en [character.GetRite.GetName]#!"
+ carnx_sex_interaction_sodomy_shunned_warning_tt: "#X La sodomie est mal vue en [character.GetRite.GetName]#!"
+ carnx_sex_interaction_adultery_crime_warning_tt: "#X L’adultère est illégal en [character.GetRite.GetName]#!"
+ carnx_sex_interaction_adultery_shunned_warning_tt: "#X L’adultère est mal vu en [character.GetRite.GetName]#!"
+ carnx_sex_interaction_incest_crime_warning_tt: "#X L’inceste est illégal en [character.GetRite.GetName]#!"
+ carnx_sex_interaction_incest_shunned_warning_tt: "#X L’inceste est mal vu en [character.GetRite.GetName]#!"
 
  carnx_sex_orgy_option: "Inclure un deuxième partenaire"
  carnx_sex_orgy_option_desc: "Inclure un deuxième partenaire dans vos ébats. Cette option est disponible parce que vous êtes $trait_lustful$ ou $trait_rakish$ et qu’il y a des partenaires éligibles."

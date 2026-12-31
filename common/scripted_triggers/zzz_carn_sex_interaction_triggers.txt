@@ -10,7 +10,7 @@ carn_relationship_allows_free_sex_trigger = {
 		AND = {
 			has_relation_slave = $PARTNER$
 			NOT = {
-				relation_with_character_is_incestuous_in_my_faith_trigger = {
+				relation_with_character_is_incestuous_in_my_rite_trigger = {
 					CHARACTER = $PARTNER$
 				}
 			}
