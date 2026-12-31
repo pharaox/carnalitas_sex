@@ -2,6 +2,10 @@
 
 ## Version 0.13.1
 
+### Localization
+
+* Updated French translation by **@m4conazao**.
+
 ### Bug Fixes
 
 * Fixed the sodomy, adultery, and incest warnings in sex interaction tooltips to show the name of the character's rite instead of their faith.
